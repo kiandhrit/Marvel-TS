@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvel Universe Fan Website</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#080808;
+color:white;
+}
+
+header{
+background:#b30000;
+padding:20px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1{
+text-align:center;
+font-size:42px;
+letter-spacing:3px;
+}
+
+nav{
+margin-top:15px;
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h2{
+font-size:70px;
+color:#ff3b3b;
+text-shadow:3px 3px 10px black;
+}
+
+.hero p{
+font-size:24px;
+margin:20px 0;
+}
+
+.hero button{
+padding:15px 35px;
+font-size:20px;
+background:#ff0000;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:8px;
+transition:.3s;
+}
+
+.hero button:hover{
+background:gold;
+color:black;
+transform:scale(1.05);
+}
+
+section{
+padding:60px 8%;
+}
+
+section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#ff4040;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#181818;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 0 15px rgba(255,0,0,.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px red;
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+font-size:28px;
+color:gold;
+}
+
+.card p{
+padding:0 15px 20px;
+line-height:1.6;
+}
+
+.timeline{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.event{
+background:#181818;
+padding:20px;
+border-left:6px solid red;
+border-radius:8px;
+}
+
+.fact{
+background:#121212;
+padding:25px;
+margin:20px 0;
+border-radius:10px;
+font-size:20px;
+border-left:5px solid gold;
+}
+
+footer{
+background:#b30000;
+padding:30px;
+text-align:center;
+font-size:18px;
+margin-top:50px;
+}
+
+@media(max-width:700px){
+
+.hero h2{
+font-size:45px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+header h1{
+font-size:30px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>MARVEL UNIVERSE</h1>
+
+<nav>
+<a href="#heroes">Heroes</a>
+<a href="#movies">Movies</a>
+<a href="#timeline">Timeline</a>
+<a href="#facts">Facts</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h2>WELCOME TO THE MARVEL UNIVERSE</h2>
+
+<p>Discover Earth's Mightiest Heroes, legendary battles, and epic adventures.</p>
+
+<button onclick="alert('Excelsior! Welcome to Marvel Universe!')">
+Explore Now
+</button>
+
+</div>
+
+</section>
+
+<section id="heroes">
+
+<h2>Featured Heroes</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=600&q=80">
+
+<h3>Iron Man</h3>
+
+<p>Tony Stark is a genius billionaire who built the Iron Man suit and became one of the Avengers' greatest leaders.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=600&q=80">
+
+<h3>Captain America</h3>
+
+<p>Steve Rogers carries the legendary vibranium shield and inspires heroes with courage and leadership.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1626379953822-baec19c3accd?auto=format&fit=crop&w=600&q=80">
+
+<h3>Thor</h3>
+
+<p>The God of Thunder wields Mjolnir and Stormbreaker to defend Asgard and Earth.</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1626808642875-0aa545482dfb?auto=format&fit=crop&w=600&q=80">
+
+<h3>Spider-Man</h3>
+
+<p>Peter Parker protects New York with amazing agility, intelligence, and his famous web shooters.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="movies">
+
+<h2>Popular Marvel Movies</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Avengers: Endgame</h3>
+
+<p>The Avengers fight Thanos in the ultimate battle to restore the universe.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Infinity War</h3>
+
+<p>Heroes unite to stop Thanos from collecting all six Infinity Stones.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Spider-Man: No Way Home</h3>
+
+<p>Multiple Spider-Men join forces across the multiverse.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Black Panther</h3>
+
+<p>King T'Challa protects Wakanda and its powerful Vibranium.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="timeline">
+
+<h2>Marvel Timeline</h2>
+
+<div class="timeline">
+
+<div class="event">
+<h3>2008</h3>
+<p>Iron Man begins the Marvel Cinematic Universe.</p>
+</div>
+
+<div class="event">
+<h3>2012</h3>
+<p>The Avengers assemble for the first time.</p>
+</div>
+
+<div class="event">
+<h3>2018</h3>
+<p>Infinity War changes the universe forever.</p>
+</div>
+
+<div class="event">
+<h3>2019</h3>
+<p>Endgame concludes the Infinity Saga.</p>
+</div>
+
+<div class="event">
+<h3>Today</h3>
+<p>The Multiverse Saga continues with exciting new heroes and adventures.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="facts">
+
+<h2>Marvel Fun Facts</h2>
+
+<div class="fact">
+🦸 Iron Man was the first MCU movie released.
+</div>
+
+<div class="fact">
+⚡ Thor is inspired by Norse mythology.
+</div>
+
+<div class="fact">
+🕷 Spider-Man first appeared in Amazing Fantasy #15 (1962).
+</div>
+
+<div class="fact">
+💎 There are six Infinity Stones in the MCU.
+</div>
+
+<div class="fact">
+🌍 The Avengers are Earth's Mightiest Heroes.
+</div>
+
+</section>
+
+<footer>
+
+<h2>Marvel Universe Fan Website</h2>
+
+<p>Made for Marvel fans ❤️</p>
+
+<p>This is an unofficial fan-made website and is not affiliated with Marvel or Disney.</p>
+
+</footer>
+
+</body>
+</html>
